@@ -1,7 +1,7 @@
 import Link from "next/link";
 
 export const metadata = {
-  title: "Terms of Service — Vesper",
+  title: "Terms of Service — Savorar",
 };
 
 export default function TermsPage() {
@@ -28,7 +28,7 @@ export default function TermsPage() {
             marginBottom: "2rem",
           }}
         >
-          ← Back to Vesper
+          ← Back to Savorar
         </Link>
 
         <h1
@@ -69,7 +69,7 @@ export default function TermsPage() {
               1. Service Description
             </h2>
             <p>
-              Vesper provides independent restaurants with a custom website, online ordering system,
+              Savorar provides independent restaurants with a custom website, online ordering system,
               and management dashboard. The service is offered on a subscription basis at $79/month
               following a one-time setup fee of $2,000.
             </p>
@@ -80,7 +80,7 @@ export default function TermsPage() {
               2. Zero Commission Policy
             </h2>
             <p>
-              Vesper charges no commission on orders processed through your platform. The monthly
+              Savorar charges no commission on orders processed through your platform. The monthly
               subscription fee is your only recurring cost. This policy is permanent and will not
               change during the term of your subscription.
             </p>
@@ -113,7 +113,7 @@ export default function TermsPage() {
             </h2>
             <p>
               For questions regarding these terms, contact us at{" "}
-              <span style={{ color: "#6366F1" }}>legal@vesper.com</span>.
+              <span style={{ color: "#6366F1" }}>legal@savorar.com</span>.
             </p>
           </section>
         </div>

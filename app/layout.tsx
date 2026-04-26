@@ -29,11 +29,11 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 export const metadata: Metadata = {
-  title: "Vesper — Zero Commission Online Ordering for Independent Restaurants",
+  title: "Savorar — Zero Commission Online Ordering for Independent Restaurants",
   description:
-    "Vesper gives independent restaurants a custom website, direct ordering system, and zero-commission sales — for $79/month. Stop paying 15–30% to delivery apps.",
+    "Savorar gives independent restaurants a custom website, direct ordering system, and zero-commission sales — for $79/month. Stop paying 15–30% to delivery apps.",
   openGraph: {
-    title: "Vesper — Zero Commission Online Ordering",
+    title: "Savorar — Zero Commission Online Ordering",
     description: "Stop paying commission. Start keeping your profit.",
     type: "website",
   },

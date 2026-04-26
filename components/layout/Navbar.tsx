@@ -51,10 +51,10 @@ export function Navbar() {
             <button
               onClick={() => scrollTo("#hero")}
               className="flex items-center gap-1.5"
-              aria-label="Vesper home"
+              aria-label="Savorar home"
             >
               <span style={{ fontFamily: "var(--font-jakarta)", fontSize: "1.5rem", fontWeight: 800, color: "#0F172A", letterSpacing: "-0.03em" }}>
-                Vesper
+                Savorar
               </span>
               <span style={{ width: 6, height: 6, borderRadius: "50%", background: "#4F46E5", display: "block", marginTop: 2 }} />
             </button>

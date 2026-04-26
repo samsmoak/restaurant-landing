@@ -1,7 +1,7 @@
 import Link from "next/link";
 
 export const metadata = {
-  title: "Privacy Policy — Vesper",
+  title: "Privacy Policy — Savorar",
 };
 
 export default function PrivacyPage() {
@@ -28,7 +28,7 @@ export default function PrivacyPage() {
             marginBottom: "2rem",
           }}
         >
-          ← Back to Vesper
+          ← Back to Savorar
         </Link>
 
         <h1
@@ -71,7 +71,7 @@ export default function PrivacyPage() {
             <p>
               When you submit an inquiry through our website, we collect your restaurant name, contact
               information (name, phone, email), location, and revenue information. This information is
-              used solely to contact you about Vesper&apos;s services.
+              used solely to contact you about Savorar&apos;s services.
             </p>
           </section>
 
@@ -102,7 +102,7 @@ export default function PrivacyPage() {
             </h2>
             <p>
               If you have questions about this privacy policy or your data, contact us at{" "}
-              <span style={{ color: "#6366F1" }}>privacy@vesper.com</span>.
+              <span style={{ color: "#6366F1" }}>privacy@savorar.com</span>.
             </p>
           </section>
         </div>

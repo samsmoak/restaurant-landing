@@ -9,7 +9,7 @@ export function Footer() {
         <div>
           <div className="flex items-center gap-1.5 mb-2">
             <span style={{ fontFamily: "var(--font-jakarta)", fontSize: "1.5rem", fontWeight: 800, color: "#FFFFFF", letterSpacing: "-0.02em" }}>
-              Vesper
+              Savorar
             </span>
             <span style={{ width: 6, height: 6, borderRadius: "50%", background: "#4F46E5", display: "block" }} />
           </div>
@@ -41,7 +41,7 @@ export function Footer() {
 
       <div className="max-w-7xl mx-auto mt-8 pt-6" style={{ borderTop: "1px solid #1E293B" }}>
         <p style={{ fontFamily: "var(--font-space)", fontSize: "0.75rem", color: "#475569", letterSpacing: "0.05em" }}>
-          © 2025 Vesper. Built for independent restaurants.
+          © 2025 Savorar. Built for independent restaurants.
         </p>
       </div>
     </footer>

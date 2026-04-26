@@ -172,7 +172,7 @@ export function HeroSection() {
             transition={{ delay: baseDelay + 0.9, duration: 0.8 }}
             style={{ fontFamily: "var(--font-inter)", fontSize: "clamp(1rem, 2vw, 1.2rem)", color: "#475569", maxWidth: 560, lineHeight: 1.7, marginBottom: "2rem" }}
           >
-            Vesper gives independent restaurants a custom website, direct ordering system, and zero-commission sales — for $79/month.
+            Savorar gives independent restaurants a custom website, direct ordering system, and zero-commission sales — for $79/month.
           </motion.p>
 
           {/* Math hook pill */}
@@ -186,7 +186,7 @@ export function HeroSection() {
               Restaurants on Uber Eats pay{" "}
               <span style={{ color: "#4F46E5", fontWeight: 700 }}>$1,500–$3,000/month</span>{" "}
               in commission.{" "}
-              <span style={{ color: "#0F172A", fontWeight: 700 }}>Vesper costs $79.</span>
+              <span style={{ color: "#0F172A", fontWeight: 700 }}>Savorar costs $79.</span>
             </p>
           </motion.div>
 

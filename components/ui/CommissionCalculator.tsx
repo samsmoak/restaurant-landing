@@ -74,9 +74,9 @@ export function CommissionCalculator() {
           );
         })}
 
-        {/* Vesper row */}
+        {/* Savorar row */}
         <div className="grid grid-cols-3 gap-4 mt-2" style={{ background: "#EEF2FF", border: "1px solid #C7D2FE", padding: "0.75rem 0.5rem", borderRadius: 6 }}>
-          <span style={{ fontFamily: "var(--font-space)", fontSize: "0.875rem", color: "#4F46E5", fontWeight: 700 }}>Vesper</span>
+          <span style={{ fontFamily: "var(--font-space)", fontSize: "0.875rem", color: "#4F46E5", fontWeight: 700 }}>Savorar</span>
           <span className="text-center" style={{ fontFamily: "var(--font-space)", fontSize: "0.875rem", color: "#4F46E5", fontWeight: 700 }}>0%</span>
           <span className="text-right" style={{ fontFamily: "var(--font-space)", fontSize: "0.875rem", color: "#4F46E5", fontWeight: 700 }}>$0</span>
         </div>

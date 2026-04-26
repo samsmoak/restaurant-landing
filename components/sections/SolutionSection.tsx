@@ -52,7 +52,7 @@ export function SolutionSection() {
             variants={fadeUp}
             style={{ fontFamily: "var(--font-inter)", fontSize: "1.05rem", color: "#475569", maxWidth: 520, margin: "0 auto", lineHeight: 1.7 }}
           >
-            Vesper isn&apos;t a marketplace. It&apos;s your restaurant&apos;s own online presence — designed for you, owned by you.
+            Savorar isn&apos;t a marketplace. It&apos;s your restaurant&apos;s own online presence — designed for you, owned by you.
           </motion.p>
         </motion.div>
 

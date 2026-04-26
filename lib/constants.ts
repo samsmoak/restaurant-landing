@@ -3,7 +3,7 @@ import type { FAQItem, TestimonialData, FeatureItem, PillarCard, ProcessStep } f
 export const TESTIMONIALS: TestimonialData[] = [
   {
     quote:
-      "We were paying DoorDash almost $2,800 a month. Now we pay $79 and keep everything. Vesper paid for itself in the first week.",
+      "We were paying DoorDash almost $2,800 a month. Now we pay $79 and keep everything. Savorar paid for itself in the first week.",
     name: "Marco R.",
     restaurant: "Trattoria Marco, Austin TX",
     rating: 5,
@@ -48,7 +48,7 @@ export const FAQS: FAQItem[] = [
   {
     question: "Who handles payments from customers?",
     answer:
-      "Your customers pay through Stripe, and the money goes directly to your bank account. Vesper never touches your sales revenue.",
+      "Your customers pay through Stripe, and the money goes directly to your bank account. Savorar never touches your sales revenue.",
   },
   {
     question: "What if I want to cancel?",
@@ -58,12 +58,12 @@ export const FAQS: FAQItem[] = [
   {
     question: "Do I need technical knowledge to run this?",
     answer:
-      "None at all. The dashboard is built for restaurant owners, not IT teams. If you can use a smartphone, you can use Vesper.",
+      "None at all. The dashboard is built for restaurant owners, not IT teams. If you can use a smartphone, you can use Savorar.",
   },
   {
-    question: "Can I keep using Uber Eats and DoorDash while using Vesper?",
+    question: "Can I keep using Uber Eats and DoorDash while using Savorar?",
     answer:
-      "Absolutely. Most restaurants start by running Vesper alongside the delivery apps, then gradually shift customers to their own site as they see the savings add up.",
+      "Absolutely. Most restaurants start by running Savorar alongside the delivery apps, then gradually shift customers to their own site as they see the savings add up.",
   },
 ];
 

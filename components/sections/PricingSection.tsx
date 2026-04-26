@@ -39,7 +39,7 @@ function MathCard() {
           <span style={{ color: "#EF4444", fontWeight: 600 }}>~$2,000/mo ($24,000/yr)</span>
         </div>
         <div style={{ display: "flex", justifyContent: "space-between", borderBottom: "1px solid #E2E8F0", paddingBottom: "0.5rem", marginBottom: "0.5rem" }}>
-          <span>Vesper cost:</span>
+          <span>Savorar cost:</span>
           <span style={{ color: "#4F46E5", fontWeight: 600 }}>$79/mo ($948/yr)</span>
         </div>
         <div style={{ display: "flex", justifyContent: "space-between" }}>
